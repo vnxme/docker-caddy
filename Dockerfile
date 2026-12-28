@@ -27,7 +27,7 @@ RUN \
   --with github.com/greenpau/caddy-trace@b849748ae8ff2e3a1c2c92b382cdc73f3d94dca0 \
   --with github.com/mholt/caddy-dynamicdns@67d107a42c0279f6e6d58a6afe646745c8b44f78 \
   --with github.com/mholt/caddy-events-exec@3a351bf9c023b8f9305aaceaa5bf004b31a0ca3d \
-  --with github.com/mholt/caddy-l4@83261eddca6a4a20bcdb8790f6393d9e6f140abf \
+  --with github.com/mholt/caddy-l4@dfd9bd8cac9f46f512d5383851a2a447629ea78b \
   --with github.com/mholt/caddy-ratelimit@5625512f24f6f59d6f64fb3aafe5eecff0b286db \
   --with github.com/mholt/caddy-webdav@fa2f366b0d75e54c2e381c0aefc3a8df8bf5794b \
   --with github.com/WeidiDeng/caddy-cloudflare-ip@f53b62aa13cb7ad79c8b47aacc3f2f03989b67e5
